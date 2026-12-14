@@ -1,0 +1,10 @@
+{
+  "ports": "spatie/laravel-query-builder",
+  "parity": "partial",
+  "missing": [
+    "Filtering on relationship attributes with dot notation (e.g. exact('posts.title') with relation constraint)",
+    "Nested belongsTo filters (e.g. post.author)",
+    "Nested includes by name (e.g. include=posts.comments) without a custom callback",
+    "Selecting only the requested columns on model queries (sparse fieldsets trim the JSON output instead)"
+  ]
+}
